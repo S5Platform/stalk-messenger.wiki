@@ -68,6 +68,8 @@ react-native link
 apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
 ```
 
+### Manual Installation (Push Notification)
+https://github.com/zo0r/react-native-push-notification
 
 ```
 watchman watch-del-all
