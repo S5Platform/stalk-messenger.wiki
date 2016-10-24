@@ -71,6 +71,8 @@ apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
 ### Manual Installation (Push Notification)
 https://github.com/zo0r/react-native-push-notification
 
+### Manual Installation (SocketIO)
+https://github.com/S5Platform/react-native-socketio
 ```
 watchman watch-del-all
 npm start -- --reset-cache
