@@ -73,6 +73,8 @@ https://github.com/zo0r/react-native-push-notification
 
 ### Manual Installation (SocketIO)
 https://github.com/S5Platform/react-native-socketio
+
+## Build and Run
 ```
 watchman watch-del-all
 npm start -- --reset-cache
