@@ -11,6 +11,7 @@ cd s5messenger
 ### Install modules
 ```
 npm install --save redux react-redux redux-logger redux-persist redux-thunk tween-functions moment
+npm install --save react-addons-shallow-compare
 npm install --save react-native-tab-view
 npm install --save s5platform/Parse-SDK-JS
 npm install --save s5platform/react-native-gifted-listview
