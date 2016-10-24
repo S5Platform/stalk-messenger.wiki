@@ -1,3 +1,7 @@
+**( For developers )**
+
+This tutorial is about how to make stalk-messenger project from scratch.
+
 ### Init project
 ```
 react-native init s5messenger
