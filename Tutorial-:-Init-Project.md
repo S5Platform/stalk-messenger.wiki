@@ -23,6 +23,7 @@ npm install --save react-native-vector-icons
 npm install --save react-native-gifted-chat
 npm install --save react-native-push-notification
 npm install --save-dev faker remote-redux-devtools
+npm install --save react-native-device-info
 ```
 
 ### Automatic installation
