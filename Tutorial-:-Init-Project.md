@@ -22,8 +22,8 @@ npm install --save react-native-linear-gradient
 npm install --save react-native-vector-icons
 npm install --save react-native-gifted-chat
 npm install --save react-native-push-notification
-npm install --save-dev faker remote-redux-devtools
 npm install --save react-native-device-info
+npm install --save-dev faker remote-redux-devtools babel-cli
 ```
 
 ### Automatic installation
