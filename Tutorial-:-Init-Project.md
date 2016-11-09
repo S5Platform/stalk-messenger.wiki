@@ -2,13 +2,13 @@
 
 This tutorial is about how to make stalk-messenger project from scratch.
 
-### Init project
+## Init project
 ```
 react-native init s5messenger
 cd s5messenger
 ```
 
-### Install modules
+## Install modules
 ```
 npm install --save redux react-redux redux-logger redux-persist redux-thunk tween-functions moment
 npm install --save react-addons-shallow-compare
@@ -26,12 +26,12 @@ npm install --save react-native-device-info
 npm install --save-dev faker remote-redux-devtools babel-cli
 ```
 
-### Automatic installation
+## Automatic installation
 ```
 react-native link
 ```
 
-### Manual Installation
+## Manual Installation for Android
 
 **android/app/build.gradle**
 ```
@@ -118,13 +118,13 @@ dependencies {
 apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"
 ```
 
-### Manual Installation (Push Notification) only for IOS
-https://github.com/zo0r/react-native-push-notification
+## Manual Installation for IOS
+
+**1. Push Notification** 
 
 See [https://facebook.github.io/react-native/docs/pushnotificationios.html#content](https://facebook.github.io/react-native/docs/pushnotificationios.html#content)
 
-### Manual Installation (SocketIO) only for IOS
-https://github.com/S5Platform/react-native-socketio
+**2. SocketIO**
 ```
 1. Open up your project in xcode and right click the package.
 2. Click Add files to 'Your project name'
@@ -138,6 +138,7 @@ https://github.com/S5Platform/react-native-socketio
 10. Double Click on the column (likely has other search paths in it already)
 11. Enter this text at the bottom of the column $(SRCROOT)/../node_modules/react-native-socketio/ios/RNSwiftSocketIO
 ```
+
 ## Build and Run
 ```
 watchman watch-del-all
